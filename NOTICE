@@ -1,0 +1,14 @@
+pg_ossie (adapted fork)
+
+This product is derived from Snowflake-Labs/pg_ossie
+(https://github.com/Snowflake-Labs/pg_ossie), which is distributed under the
+Apache License, Version 2.0.
+
+Modifications in this fork: partition-aware export, standalone unique-index
+support, principal-filtered projection, catalog fingerprints and staleness
+checks, append-only document history, spec-version gating for 0.3.0.dev0,
+and a SECURITY DEFINER privilege surface. See README.md for the full list.
+
+Apache Ossie itself (https://github.com/apache/ossie) is a separate project
+and is not bundled here; only documents conforming to its specification are
+stored.

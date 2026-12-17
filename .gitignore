@@ -1,0 +1,7 @@
+results/
+regression.diffs
+regression.out
+tmp/
+*.log
+.DS_Store
+sql/pg_ossie_setup.sql

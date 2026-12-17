@@ -1,0 +1,6 @@
+# pg_ossie -- Apache Ossie document storage for PostgreSQL (adapted fork)
+comment = 'Store and expose Ossie semantic-model documents per schema'
+default_version = '0.2.0'
+relocatable = false
+schema = ossie
+requires = 'plpgsql'
